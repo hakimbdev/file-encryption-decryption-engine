@@ -1,0 +1,7 @@
+{
+    "public_key": "recipient_pub.pem",
+    "private_key": "recipient_priv.pem",
+    "default_encrypt_file": "secret.txt",
+    "output_bundle": "encrypted_package.json"
+  }
+  
